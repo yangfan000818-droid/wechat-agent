@@ -1,0 +1,12 @@
+/config/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local bridge private config, runtime state, logs & compiled binary
+/bridge/config.json
+/bridge/state.json
+/bridge/bridge.log
+/bridge/.bridge.pid
+/bridge/ocr-senders
